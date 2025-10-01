@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.thymeleaf.org"
+    xmlns:sec="http://www.thymeleaf.org">
+
+<head th:replace="~{base::head}"></head>
+
+<body>
+    <!-- Navbar Start -->
+    <div th:replace="~{base::navbar(menu='active')}"></div>
+    <!-- Navbar End -->
+    
+    <!-- Page Header Start -->
+    <div th:replace="~{base::header(text='Menu')}"></div>
+    <!-- Page Header End -->
+
+
+    <!-- Menu Start -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Menu & Pricing</h4>
+                <h1 class="display-4">Competitive Pricing</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Floral & Fresh Scents</h1>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-1.jpg" alt="">
+                            <h5 class="menu-price">$89</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Eternal Bloom</h4>
+                            <p class="m-0">A delicate bouquet of Bulgarian rose and peony, lifted by sparkling bergamot.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-2.jpg" alt="">
+                            <h5 class="menu-price">$107</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Velvet Cocoon</h4>
+                            <p class="m-0">Indulgent dark cocoa and rich vanilla, wrapped in a warm embrace of amber and sandalwood. A decadent and comforting scent for cozy evenings.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-3.jpg" alt="">
+                            <h5 class="menu-price">$78</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Lait de Soleil</h4>
+                            <p class="m-0">Creamy coconut milk, soft white musk, and a hint of almond blossom. This sun-kissed scent is like wearing a gentle ray of sunlight.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Woody & Mystique Scents</h1>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-1.jpg" alt="">
+                            <h5 class="menu-price">$95</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Noir Obscura</h4>
+                            <p class="m-0">The essence of black coffee, dark plum, and smoked oud. A bold, intense, and mysterious fragrance for a powerful presence.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-2.jpg" alt="">
+                            <h5 class="menu-price">$110</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Cacao Intenso</h4>
+                            <p class="m-0">A sophisticated blend of bitter cacao, patchouli, and a touch of spicy pink pepper. An opulent and deep scent for the confident individual.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-3.jpg" alt="">
+                            <h5 class="menu-price">$83</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Silken Mist</h4>
+                            <p class="m-0">A refreshing fusion of iced pear, jasmine, and clean musk. This fragrance is as cool and inviting as a morning breeze.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Menu End -->
+
+
+    <!-- Footer Start -->
+    <div th:replace="~{base::footer}"></div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <div th:replace="~{base::script}"></div>
+</body>
+
+</html>

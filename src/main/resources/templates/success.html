@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.thymeleaf.org"
+    xmlns:sec="http://www.thymeleaf.org">
+
+<head th:replace="~{base::head}"></head>
+
+<body>
+    <!-- Navbar Start -->
+    <div th:replace="~{base::navbar}"></div>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div th:replace="~{base::header(text='Success')}"></div>
+    <!-- Page Header End -->
+
+
+    <!-- Success Start -->
+    <div class="container-fluid py-5">
+  <div class="container">
+    <h3 class="mb-4">✅ Booking Success</h3>
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped text-center align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>Field</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Name</td>
+            <td th:text="${booked.name}"></td>
+          </tr>
+          <tr>
+            <td>Phone Number</td>
+            <td th:text="${booked.phonenumber}"></td>
+          </tr>
+          <tr>
+            <td>Email</td>
+            <td th:text="${booked.email}"></td>
+          </tr>
+          <tr>
+            <td>Date</td>
+            <td th:text="${booked.date}"></td>
+          </tr>
+          <tr>
+            <td>Time</td>
+            <td th:text="${booked.time}"></td>
+          </tr>
+          <tr>
+            <td>Person(s)</td>
+            <td th:text="${booked.person}"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+    <!-- Success End -->
+
+    <!-- Footer Start -->
+    <div th:replace="~{base::footer}"></div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <div th:replace="~{base::script}"></div>
+</body>
+
+</html>

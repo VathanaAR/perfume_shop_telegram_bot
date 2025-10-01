@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.thymeleaf.org"
+    xmlns:sec="http://www.thymeleaf.org">
+
+<head th:replace="~{base::head}"></head>
+
+<body>
+    <!-- Navbar Start -->
+    <div th:replace="~{base::navbar(home='active')}">
+    </div>
+    <!-- Navbar End -->
+    
+    <!-- Carousel Start -->
+    <div class="container-fluid p-0 mb-5">
+        <div id="blog-carousel" class="carousel slide overlay-bottom" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="img/coffee-4334647_1920.jpg" alt="Image">
+                    <div class="carousel-caption1 d-flex flex-column align-items-center justify-content-center">
+                        <h1 class="display-1 text-black m-0">VathanaPERFUME</h1>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="img/coffee-6024401_1920.jpg" alt="Image">
+                    <div class="carousel-caption1 d-flex flex-column align-items-center justify-content-center">
+                        <h1 class="display-1 text-black m-0">VathanaPERFUME</h1>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#blog-carousel" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a class="carousel-control-next" href="#blog-carousel" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+    </div>
+    <!-- Carousel End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">About Us</h4>
+                <h1 class="display-4">Serving Since 1950</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Story</h1>
+                    <h5 class="mb-3">Our journey began in 1950, not in a grand laboratory, but in the sun-drenched fields of Grasse, where the true soul of fragrance is born.</h5>
+                    <p>For generations, we have dedicated ourselves to the art of perfumery, honoring time-honored techniques while embracing the new.</p>
+                    </div>
+                <div class="col-lg-4 py-5 py-lg-0" style="min-height: 500px;">
+                    <div class="position-relative h-100">
+                        <img class="position-absolute w-100 h-100" src="img/about.png" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Vision</h1>
+                    <p>Our commitment is to sustainable and ethical craftsmanship, ensuring that the beauty we create respects both the people and the planet that make it possible.</p>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>70+ Years of Artisan Craftsmanship</h5>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i> Ethically Sourced Ingredients</h5>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>Cruelty-Free & Responsibly Made</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Service Start -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Our Services</h4>
+                <h1 class="display-4">Luxury & Bespoke Fragrances</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-1.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>
+								<i class=""></i>Fastest Fragrance
+								Delivery
+							</h4>
+							<p class="m-0">We understand that when you find your
+								signature scent, you can't wait to make it yours. That's why we offer swift and secure door-to-door delivery.</p>
+						
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-2.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>
+								<i class=""></i>Exceptional Ingredient
+								Quality
+							</h4>
+							<p class="m-0">The soul of a great perfume is in its
+								ingredients. We are committed to using only the finest, most
+								aromatic raw materials sourced from ethical growers around the
+								world.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-3.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>
+								<i class=""></i>Scent Consultation &
+								Profiling
+							</h4>
+							<p class="m-0">Finding the perfect perfume is a personal
+								journey. Our expert fragrance consultants are here to guide you.
+								</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-4.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4>
+								<i class=""></i>Private & Corporate Gifting
+							</h4>
+							<p class="m-0">Elevate your gifting with a touch of personal aroma. We offer bespoke gifting services for both private and corporate clients, creating custom fragrance sets, branded packages, and unique scent experiences that leave a lasting impression.
+
+</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- Offer Start -->
+    <div class="offer container-fluid my-5 py-5 text-center">
+        <div class="container py-5">
+            <h1 class="display-3 text-primary mt-3">50% OFF</h1>
+            <h1 class="text-white mb-3">Sunday Special Offer</h1>
+            <h4 class="text-white font-weight-normal mb-4 pb-3">Only for Sunday from 1st Jan to 30th Jan 2026</h4>
+            <form class="form-inline justify-content-center mb-4">
+                <div class="input-group">
+                    <input type="text" class="form-control p-4" placeholder="Your Email" style="height: 60px;">
+                    <div class="input-group-append">
+                        <button class="btn btn-primary font-weight-bold px-4" type="submit">Sign Up</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- Offer End -->
+
+
+    <!-- Menu Start -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Menu & Pricing</h4>
+                <h1 class="display-4">Competitive Pricing</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Floral & Fresh Scents</h1>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-1.jpg" alt="">
+                            <h5 class="menu-price">$89</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Eternal Bloom</h4>
+                            <p class="m-0">A delicate bouquet of Bulgarian rose and peony, lifted by sparkling bergamot.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-2.jpg" alt="">
+                            <h5 class="menu-price">$107</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Velvet Cocoon</h4>
+                            <p class="m-0">Indulgent dark cocoa and rich vanilla, wrapped in a warm embrace of amber and sandalwood. A decadent and comforting scent for cozy evenings.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-3.jpg" alt="">
+                            <h5 class="menu-price">$78</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Lait de Soleil</h4>
+                            <p class="m-0">Creamy coconut milk, soft white musk, and a hint of almond blossom. This sun-kissed scent is like wearing a gentle ray of sunlight.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Woody & Mystique Scents</h1>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-1.jpg" alt="">
+                            <h5 class="menu-price">$95</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Noir Obscura</h4>
+                            <p class="m-0">The essence of black coffee, dark plum, and smoked oud. A bold, intense, and mysterious fragrance for a powerful presence.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-2.jpg" alt="">
+                            <h5 class="menu-price">$110</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Cacao Intenso</h4>
+                            <p class="m-0">A sophisticated blend of bitter cacao, patchouli, and a touch of spicy pink pepper. An opulent and deep scent for the confident individual.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="img/menu-3.jpg" alt="">
+                            <h5 class="menu-price">$83</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Silken Mist</h4>
+                            <p class="m-0">A refreshing fusion of iced pear, jasmine, and clean musk. This fragrance is as cool and inviting as a morning breeze.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Menu End -->
+
+
+    <!-- Reservation Start -->
+ <div th:replace="~{base::reservation}"></div>
+    <!-- Reservation End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Testimonial</h4>
+                <h1 class="display-4">Our Clients</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel">
+                <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-1.jpg" alt="">
+                        <div class="ml-3">
+                            <h4>Piseth Ratheany</h4>
+                            <i>Graphic Designer</i>
+                        </div>
+                    </div>
+                    <p class="m-0">As a designer, I believe in the power of sensory details. Piseth Ratheany is my go-to scent for client presentations—it’s clean, modern, and subtly confident.</p>
+                </div>
+                <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-2.jpg" alt="">
+                        <div class="ml-3">
+                            <h4>Khov Bunnvathana</h4>
+                            <i>Cyber Security</i>
+                        </div>
+                    </div>
+                    <p class="m-0">In my line of work, precision and clarity are everything. The straightforward, high-quality composition of 'Noir Obscura' resonates with me.</p>
+                </div>
+                <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-3.jpg" alt="">
+                        <div class="ml-3">
+                            <h4>Ho Jun Hong</h4>
+                            <i>Project Manager</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Juggling multiple teams requires a scent that is both energizing and calming. 'Lait de Soleil' is my secret weapon.</p>
+                </div>
+                <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="img/testimonial-4.jpg" alt="">
+                        <div class="ml-3">
+                            <h4>Mean Chanbora</h4>
+                            <i>Web Developer</i>
+                        </div>
+                    </div>
+                    <p class="m-0">I appreciate elegant code and elegant scents. 'Cacao Intenso' is like a perfectly structured algorithm—complex, layered, and incredibly efficient.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Footer Start -->
+    <div th:replace="~{base::footer}"></div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <div th:replace="~{base::script}"></div>
+    
+</body>
+
+</html>

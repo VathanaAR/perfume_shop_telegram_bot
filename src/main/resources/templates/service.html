@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:th="http://www.thymeleaf.org"
+	xmlns:sec="http://www.thymeleaf.org">
+
+<head th:replace="~{base::head}"></head>
+
+<body>
+	<!-- Navbar Start -->
+	<div th:replace="~{base::navbar(service='active')}"></div>
+	<!-- Navbar End -->
+
+	<!-- Page Header Start -->
+	<div th:replace="~{base::header(text='Services')}"></div>
+	<!-- Page Header End -->
+
+
+
+	<!-- Service Start -->
+	<div class="container-fluid pt-5">
+		<div class="container">
+			<div class="section-title">
+				<h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Our
+					Services</h4>
+				<h1 class="display-4">Luxury & Bespoke Fragrances</h1>
+			</div>
+			<div class="row">
+				<div class="col-lg-6 mb-5">
+					<div class="row align-items-center">
+						<div class="col-sm-5">
+							<img class="img-fluid mb-3 mb-sm-0" src="img/service-1.jpg"
+								alt="">
+						</div>
+						<div class="col-sm-7">
+							<h4>
+								<i class=""></i>Fastest Fragrance
+								Delivery
+							</h4>
+							<p class="m-0">We understand that when you find your
+								signature scent, you can't wait to make it yours. That's why we offer swift and secure door-to-door delivery.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-6 mb-5">
+					<div class="row align-items-center">
+						<div class="col-sm-5">
+							<img class="img-fluid mb-3 mb-sm-0" src="img/service-2.jpg"
+								alt="">
+						</div>
+						<div class="col-sm-7">
+							<h4>
+								<i class=""></i>Exceptional Ingredient
+								Quality
+							</h4>
+							<p class="m-0">The soul of a great perfume is in its
+								ingredients. We are committed to using only the finest, most
+								aromatic raw materials sourced from ethical growers around the
+								world.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-6 mb-5">
+					<div class="row align-items-center">
+						<div class="col-sm-5">
+							<img class="img-fluid mb-3 mb-sm-0" src="img/service-3.jpg"
+								alt="">
+						</div>
+						<div class="col-sm-7">
+							<h4>
+								<i class=""></i>Scent Consultation &
+								Profiling
+							</h4>
+							<p class="m-0">Finding the perfect perfume is a personal
+								journey. Our expert fragrance consultants are here to guide you.
+								</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-6 mb-5">
+					<div class="row align-items-center">
+						<div class="col-sm-5">
+							<img class="img-fluid mb-3 mb-sm-0" src="img/service-4.jpg"
+								alt="">
+						</div>
+						<div class="col-sm-7">
+							<h4>
+								<i class=""></i>Private & Corporate Gifting
+							</h4>
+							<p class="m-0">Elevate your gifting with a touch of personal aroma. We offer bespoke gifting services for both private and corporate clients, creating custom fragrance sets, branded packages, and unique scent experiences that leave a lasting impression.
+
+</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Service End -->
+
+
+	<!-- Footer Start -->
+	<div th:replace="~{base::footer}"></div>
+	<!-- Footer End -->
+
+
+	<!-- Back to Top -->
+	<div th:replace="~{base::script}"></div>
+</body>
+
+</html>
